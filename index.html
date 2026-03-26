@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>神秘星光占卜</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>✨ 神秘星光占卜 ✨</h1>
+            <p>閉上眼睛，在心中默念你的問題，然後點擊下方按鈕，宇宙將為你指引方向。</p>
+        </header>
+
+        <main>
+            <!-- 首頁區塊 -->
+            <div id="start-view" class="view active">
+                <div class="crystal-ball-container">
+                    <div class="crystal-ball"></div>
+                    <div class="shadow"></div>
+                </div>
+                <button id="draw-btn" class="primary-btn">抽取今日運勢</button>
+            </div>
+
+            <!-- 載入中動畫區塊 -->
+            <div id="loading-view" class="view hidden">
+                <p>正在與宇宙能量共鳴，解碼星象訊息中...</p>
+                <div class="spinner"></div>
+            </div>
+
+            <!-- 結果區塊 -->
+            <div id="result-view" class="view hidden">
+                <div class="result-card">
+                    <h2 id="result-title">大吉</h2>
+                    <p id="result-summary" class="summary"></p>
+                    
+                    <ul class="result-details">
+                        <li><strong>💼 工作：</strong><span id="result-work"></span></li>
+                        <li><strong>📚 學業：</strong><span id="result-study"></span></li>
+                        <li><strong>💖 愛情：</strong><span id="result-love"></span></li>
+                        <li><strong>💰 金錢：</strong><span id="result-money"></span></li>
+                    </ul>
+                    
+                    <div class="divider"></div>
+                    <p id="result-conclusion" class="conclusion"></p>
+                </div>
+                <button id="retry-btn" class="secondary-btn">再來占卜一次</button>
+            </div>
+        </main>
+        
+        <footer>
+            <p>&copy; 2026 神秘星光占卜. 帶給你每天的微光指引。</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
